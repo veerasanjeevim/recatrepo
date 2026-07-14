@@ -4,6 +4,7 @@ import Home from "./compo/Home";
 import About from "./compo/About";
 import Contact from "./compo/Contact";
 import End from "./compo/End";
+import { Route, Routes } from 'react-router-dom';
 
 const App = () => {
   return (<>
